@@ -1,0 +1,13 @@
+{
+  "name": "xmas2026-sample",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "set-password": "node server/set-password.mjs",
+    "start": "node --env-file-if-exists=.env.access server/server.mjs",
+    "test": "node --test tests/access.test.mjs"
+  },
+  "engines": { "node": ">=22.12" }
+}
